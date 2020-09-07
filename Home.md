@@ -1,6 +1,6 @@
 # RoundedPixels Wiki
 
-RoundedPixels started last night (Sept 05, 2020) as a weekend fund project.
+RoundedPixels started last night (Sept 05, 2020) as a weekend fun project.
 
 I have never been a big fan for pixel art only for one reason - the harsh corners of a pixel iritates me. so I decided to do some game art in a rounded pixel settings and rather than googling for existing ones, I implemented the basic version for my own.
 
