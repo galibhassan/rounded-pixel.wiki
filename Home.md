@@ -8,6 +8,8 @@ Here are some arts done by the POC-version of RoundedPixels.
 
 ## Image Samples
 
+![Landscape](https://raw.githubusercontent.com/galibhassan/images/master/Landscape%2002.jpg)
+
 ![Luigi](https://raw.githubusercontent.com/galibhassan/images/master/roundedPixels%20wiki%20-%20%20(1)%20-%20Luigi.png)
 
 ![Sunset](https://raw.githubusercontent.com/galibhassan/images/master/roundedPixels%20wiki%20-%20%20(2)%20-%20Sunset.png)
